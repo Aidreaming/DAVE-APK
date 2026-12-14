@@ -1,9 +1,9 @@
 {
   "format": "dave-food-catalog-v1",
-  "revision": "728df20bae34fdab44f2472c1fc789f375dfa88743aba17fe85da7ea048a842d",
-  "publishedAt": "2026-12-07T16:14:58.775268+00:00",
-  "products": 184717,
-  "totalBytes": 28231322,
+  "revision": "cfa449db80e7ac69a9499575b92238916337cf7642276297ebad982abce1f018",
+  "publishedAt": "2026-12-14T21:34:13.690239+00:00",
+  "products": 185055,
+  "totalBytes": 28282716,
   "source": {
     "name": "Open Food Facts contributors",
     "url": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
@@ -12,609 +12,609 @@
   "files": [
     {
       "name": "products-00.json.bin",
-      "bytes": 290904,
-      "sha256": "81b6ac1693467e4c55ce0c3a8bb1096c03f7295334b746f331b8bb4de34dc95e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-00.json.bin"
+      "bytes": 291180,
+      "sha256": "a9634feddfc865ef7f20b128ada2fdcb3b9d31a0d9e53e065649e00b62271acc",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-00.json.bin"
     },
     {
       "name": "products-01.json.bin",
-      "bytes": 283974,
-      "sha256": "a76d688d41a7bc813b18290f86f7eb5361fe973485410b71570917598bd2bbae",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-01.json.bin"
+      "bytes": 284691,
+      "sha256": "f1bd61cd78c14c30c33737dde7250b643862c5136582a1a377a228e72afb4a34",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-01.json.bin"
     },
     {
       "name": "products-02.json.bin",
-      "bytes": 288197,
-      "sha256": "0062d25571e3ffbcd651097cbd08d392189b67496f5ec0540ac593cf0d8515bb",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-02.json.bin"
+      "bytes": 288829,
+      "sha256": "8f3991b5e3fb2a55ad3a039a05e60f5e3f19ff72084869af2cda45320eba074b",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-02.json.bin"
     },
     {
       "name": "products-03.json.bin",
-      "bytes": 273016,
-      "sha256": "aebaf18509f0e2596aeda30a793e08a7d47d5a68e87bc5f6837fb6ed8031458d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-03.json.bin"
+      "bytes": 273584,
+      "sha256": "2454c78521983ab1e80cb94f6c3ff7deafffb8ddbe4c00ab4f06751a5bf0e3aa",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-03.json.bin"
     },
     {
       "name": "products-04.json.bin",
-      "bytes": 278058,
-      "sha256": "5ba2651f615c94278bab9d9a17d6f01d793345b9bc31d006c385da237093d4fd",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-04.json.bin"
+      "bytes": 278559,
+      "sha256": "498f6a3d81b579808de1c8891776e3d644c0a80927de8fd63585e9e119e576fc",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-04.json.bin"
     },
     {
       "name": "products-05.json.bin",
-      "bytes": 272583,
-      "sha256": "4d75adc97701e2f1b6a737a749961f48aa69e31e1e1019243eed2d5938f57114",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-05.json.bin"
+      "bytes": 273427,
+      "sha256": "e25196dcb2e1f1fcc506a6a6c4ef21be1c39d21c58538f4c73cecb0b3fcb32da",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-05.json.bin"
     },
     {
       "name": "products-06.json.bin",
-      "bytes": 276723,
-      "sha256": "0ecc37d3f6d283fad4102bb36f59bb00098de8dfeeb0d569ad987a609380991d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-06.json.bin"
+      "bytes": 276780,
+      "sha256": "8ac52436b8d1b9637f052dd19428e9877281e65e81b2dbf75a78f77ce4b8aa49",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-06.json.bin"
     },
     {
       "name": "products-07.json.bin",
-      "bytes": 278205,
-      "sha256": "8c1caf2f22a0f2d2abd03828f7b780a15ad79c8893e64970a2cbd977b7f94361",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-07.json.bin"
+      "bytes": 278678,
+      "sha256": "45f6064e4faca3a7d13bfc32f88caa163650622f354b010593e7875135dffb36",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-07.json.bin"
     },
     {
       "name": "products-08.json.bin",
-      "bytes": 274633,
-      "sha256": "6f7d1d48c43987537f80c51bceed96d1b868ca5744988a3f81ad03a50ba3b260",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-08.json.bin"
+      "bytes": 275159,
+      "sha256": "35af8239b08abe5120dc7165de65736750b55c5793cd70e7566071ae78b58324",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-08.json.bin"
     },
     {
       "name": "products-09.json.bin",
-      "bytes": 266316,
-      "sha256": "dfc3af3eadae499a3d57c2fc6e31b7493b869d5a5bd1310511305e5fb41c5214",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-09.json.bin"
+      "bytes": 266739,
+      "sha256": "003acad771998b34d767061d570ef8d3270ee767a074f8e2c2fdde77b65fbfaf",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-09.json.bin"
     },
     {
       "name": "products-10.json.bin",
-      "bytes": 254092,
-      "sha256": "9279ab0a28f4dab36e7669be7a6fac53087437f4a9ea359b2d4fdd863a636c99",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-10.json.bin"
+      "bytes": 254205,
+      "sha256": "7011493797549ae0aa716149a6810641650d424da2a01d8ca1ac5127903490b9",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-10.json.bin"
     },
     {
       "name": "products-11.json.bin",
-      "bytes": 249779,
-      "sha256": "2f3a6983323d82cb9eeda5d63d63cf62d5eacb275d052ea0b8096730f34eba98",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-11.json.bin"
+      "bytes": 249931,
+      "sha256": "b210200c16330bd3f5e35c95d575aaaa2e15306721b4bdcab45287b935a086a7",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-11.json.bin"
     },
     {
       "name": "products-12.json.bin",
-      "bytes": 265098,
-      "sha256": "3e5ec54adde824d5403d139000906be915dd430c400c639b79f6fa0390098c4a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-12.json.bin"
+      "bytes": 265428,
+      "sha256": "31edfc7b9c8ab95686a35209b4c9b828487c97845db668af13a7a86a7b500aea",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-12.json.bin"
     },
     {
       "name": "products-13.json.bin",
-      "bytes": 262130,
-      "sha256": "8a7015eefde3e8891ece65643c888d61da901b1cc52ecbdcd6c671fc3de8b4bd",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-13.json.bin"
+      "bytes": 263156,
+      "sha256": "6489189274ca4e8ff79c829a9aa543ba2ed0cb6789faba38646658210ce5c4fa",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-13.json.bin"
     },
     {
       "name": "products-14.json.bin",
-      "bytes": 264424,
-      "sha256": "1ca3e982a86887c9abc5dda4572090eedea21d6e9de03a5e949fb12233142c0d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-14.json.bin"
+      "bytes": 264749,
+      "sha256": "5a02a5f2f29adbad6822764c57ef677d20a1755ff23cee821937c30f8d4c2366",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-14.json.bin"
     },
     {
       "name": "products-15.json.bin",
-      "bytes": 270716,
-      "sha256": "760959eb0bb4cbc59afd9040cc0aefaa6ca5bba4926f32225b165aaf6f843953",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-15.json.bin"
+      "bytes": 271582,
+      "sha256": "4aa2f05240b72f9ab30403687e2ae381adb975920d19b34d2b68ab92c2bda029",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-15.json.bin"
     },
     {
       "name": "products-16.json.bin",
-      "bytes": 259204,
-      "sha256": "c81674b26b39607322165afd1012c336dc2a5f6cb73e09bce07773363ce18cbc",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-16.json.bin"
+      "bytes": 259523,
+      "sha256": "da42df10b200f05e78dba0ea547ac1ef87d8820140d2c5bd4daf1caaaca8439e",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-16.json.bin"
     },
     {
       "name": "products-17.json.bin",
-      "bytes": 264923,
-      "sha256": "9190c0306f2603f8e997c124bb986b97def62478e1189e0623b73456e9c36c08",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-17.json.bin"
+      "bytes": 265362,
+      "sha256": "448e1a004f1920c0ba3325ecb4e6bfdc29e18af2a6beb380edb4715c2ef7de24",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-17.json.bin"
     },
     {
       "name": "products-18.json.bin",
-      "bytes": 259986,
-      "sha256": "9aad4a51ff365456efd77142eab0bb76e485ed2e17c95beb602397fb0460e3df",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-18.json.bin"
+      "bytes": 260511,
+      "sha256": "c979bf664ba86879d25657211d50be07394b2eeb065bc8f3d6b248f824236137",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-18.json.bin"
     },
     {
       "name": "products-19.json.bin",
-      "bytes": 243973,
-      "sha256": "093c4b8c318f8a71f623d6c85963bd18bd922b8ea86854f47f2742bd149c860a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-19.json.bin"
+      "bytes": 244353,
+      "sha256": "e6f8db1d7b12d506fd45095dc24e3d2fa2325065cd8ea0d038dc0a7b04398764",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-19.json.bin"
     },
     {
       "name": "products-20.json.bin",
-      "bytes": 248412,
-      "sha256": "46f4c902ef3216c02613eef158518bc25cc62aa88faa78411770f0528662e35e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-20.json.bin"
+      "bytes": 248669,
+      "sha256": "2ded66183728e3eac23f818b93b3ad90ea53cc61becfd5856e267878d120b4c5",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-20.json.bin"
     },
     {
       "name": "products-21.json.bin",
-      "bytes": 248429,
-      "sha256": "d62e730f5d86a533e740b44b158ae6e33522c6d24166945cc43fb9e9f5cad7b4",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-21.json.bin"
+      "bytes": 249425,
+      "sha256": "7f09accec91efcdbd17811b0b3b8155fe7f19c25d8556b1ca8c24ba9dd65e340",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-21.json.bin"
     },
     {
       "name": "products-22.json.bin",
-      "bytes": 247594,
-      "sha256": "57ec8c5f9587f43ed6e853724a1950466d7561061f160f501e972af081eaff81",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-22.json.bin"
+      "bytes": 248301,
+      "sha256": "fc12a4aa36c87240e20aee48d7555f3d21fe82db7def5e14e655b69a946ee197",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-22.json.bin"
     },
     {
       "name": "products-23.json.bin",
-      "bytes": 247375,
-      "sha256": "8fa4262269e00f8a2b22e63ddfebbebedb5db4091b749412788b88814a522a0f",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-23.json.bin"
+      "bytes": 248378,
+      "sha256": "ff737787730a952d93554368efdec768109296bf5fed47fdaf3aeaa88227aa65",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-23.json.bin"
     },
     {
       "name": "products-24.json.bin",
-      "bytes": 239346,
-      "sha256": "33083200ce670f3b29a618ec3883ec14c7954486654e1d4dddc7eea239eda3d5",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-24.json.bin"
+      "bytes": 239918,
+      "sha256": "948b6cbe8fe1d7a270ee03b27d4fd7f7473620ef9ed1a969843ed587468db156",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-24.json.bin"
     },
     {
       "name": "products-25.json.bin",
-      "bytes": 244413,
-      "sha256": "4ffbf69734d621bbed4af0cb1ded0e4ea4a712b0a1ca27034175b12b28a8f368",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-25.json.bin"
+      "bytes": 245133,
+      "sha256": "d1355e44c4d24c5451a4b719ef7733bfec5e189d656a7e8ddfd6c71066071fe4",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-25.json.bin"
     },
     {
       "name": "products-26.json.bin",
-      "bytes": 245141,
-      "sha256": "9d907ce34b77ce157aeccd0415a7daf22e246fa16dcf0b801377781467f1f7bd",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-26.json.bin"
+      "bytes": 245282,
+      "sha256": "2f44c1278b960a0bf2d98ad878a62c2b590e55cd49f1cceefbb9e05942f77073",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-26.json.bin"
     },
     {
       "name": "products-27.json.bin",
-      "bytes": 236739,
-      "sha256": "f91190d8b540f8783570be72aeab775251ff35e5f286f60b03fd75e706049744",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-27.json.bin"
+      "bytes": 237360,
+      "sha256": "1116d073887c8394b236e34917bfdd481f2ecdf503363f723b85012dc50031fa",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-27.json.bin"
     },
     {
       "name": "products-28.json.bin",
-      "bytes": 249989,
-      "sha256": "42a6983e36cb4ee954b140444b396742750770dd3e63211b1a8e0a2d88e4c553",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-28.json.bin"
+      "bytes": 250151,
+      "sha256": "3395e34ffae0643fb39c6dc294d181379babb6f87726696605a557014a93f95e",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-28.json.bin"
     },
     {
       "name": "products-29.json.bin",
-      "bytes": 241659,
-      "sha256": "7b59dd8493bb26aaa42ccf3f246feda494747966d5c20a5c08cf2f9071b4d269",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-29.json.bin"
+      "bytes": 242052,
+      "sha256": "7a2b3fc47c6b9bc1d28f949be5cfbfde01f9b274d3de46e3e70d5f2bbede5a37",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-29.json.bin"
     },
     {
       "name": "products-30.json.bin",
-      "bytes": 239795,
-      "sha256": "1c6106cd4d2bcf5338656c4c209ef2a40552ce60ac4b1ff91ddaccfd5ed2e646",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-30.json.bin"
+      "bytes": 239993,
+      "sha256": "a180e32feed320a785943a46232be2d3465bfd4a2d79c7a2a0129c85d7e89d25",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-30.json.bin"
     },
     {
       "name": "products-31.json.bin",
-      "bytes": 236795,
-      "sha256": "de5b0d7553f50162cbfef68f4e7aeee9886a04e45f9eec0b0c2fd272f00b4c36",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-31.json.bin"
+      "bytes": 237287,
+      "sha256": "a8203ed3dcce74c1745c8fcdf4f671401dec51166155a44970c279da9d3111ac",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-31.json.bin"
     },
     {
       "name": "products-32.json.bin",
-      "bytes": 243563,
-      "sha256": "8de2e790e63d6621a455eca4cd8f09816ae7c2f8a2394977bb00042c6df78f90",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-32.json.bin"
+      "bytes": 243934,
+      "sha256": "be346966b8b581a1da685e52e9c5f4047ef462ed05721b8cf066bf495aade3ae",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-32.json.bin"
     },
     {
       "name": "products-33.json.bin",
-      "bytes": 235658,
-      "sha256": "f5341e207d7265fa4c3bccf9b316b6554f18725631f5cfc09d32a50439f2d7a0",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-33.json.bin"
+      "bytes": 235997,
+      "sha256": "1e0513612cacec470e43f5544b1a68710ecdc0e9744cab440f727cef112981d3",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-33.json.bin"
     },
     {
       "name": "products-34.json.bin",
-      "bytes": 245794,
-      "sha256": "1494dff44e5f199b5b83623c778f61eb0dda17354d0716d659094a5deea6a14c",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-34.json.bin"
+      "bytes": 246253,
+      "sha256": "1548cfc8d4ffa40593952edb6742b20e691226a10d00314b2aa2374c6932c0b3",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-34.json.bin"
     },
     {
       "name": "products-35.json.bin",
-      "bytes": 244898,
-      "sha256": "7cf91f56bd059a07d617dc5eae0f6224364efcc29da69b94f0a30acef50f3431",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-35.json.bin"
+      "bytes": 245079,
+      "sha256": "144b0900bae8f291ccd67677eaca1fbdb5d6293bd134e2ac8d2c96f83c57fc5f",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-35.json.bin"
     },
     {
       "name": "products-36.json.bin",
-      "bytes": 246288,
-      "sha256": "c6700fe03a87cb9b225e06c6020dba4bcfc30d81312a2db73d314cfe34ab2c3a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-36.json.bin"
+      "bytes": 246441,
+      "sha256": "4bb0d360f42e3852b3679f4e293847350fadfa2cd480fd7f1efd188b43f67cb9",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-36.json.bin"
     },
     {
       "name": "products-37.json.bin",
-      "bytes": 238881,
-      "sha256": "af63d4d2b83adfd87459e834bc323d685d56e775fc205dc67587f041cd75de33",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-37.json.bin"
+      "bytes": 239105,
+      "sha256": "803ad6755235781adf174c1accf5c5a0377a8daf5277dfa554007fb72009bfc6",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-37.json.bin"
     },
     {
       "name": "products-38.json.bin",
-      "bytes": 238424,
-      "sha256": "6beba12db6be2b753ed2053ab39ae35428460847558297bbb66e21d74d336c13",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-38.json.bin"
+      "bytes": 238429,
+      "sha256": "0095603bcc28c66f03395896408bcc178589478b526b180006964ee4c8c6e0cf",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-38.json.bin"
     },
     {
       "name": "products-39.json.bin",
-      "bytes": 239392,
-      "sha256": "9199a05e11651af333b849e8afd44bc39eee6c455f830d5f2cb973747fd635aa",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-39.json.bin"
+      "bytes": 239994,
+      "sha256": "4ce539beb1680e86a17df2985954df7570b5d744630ec9ec6504067109e0d409",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-39.json.bin"
     },
     {
       "name": "products-40.json.bin",
-      "bytes": 217114,
-      "sha256": "31208e6ca8965b415cd45cdadb57007cb83ccba6e7d94e8c00d90473c0c2d2b3",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-40.json.bin"
+      "bytes": 217797,
+      "sha256": "4fde5ffe9db3b5fdf39b10c180f18a14aa3e7dc9711cd6361a231f265cf6bc0a",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-40.json.bin"
     },
     {
       "name": "products-41.json.bin",
-      "bytes": 234579,
-      "sha256": "0148a0acc34584fdfecfd9a9ce37f9ccaf154dfc8d8b2de66aba7a19cb3a5702",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-41.json.bin"
+      "bytes": 235134,
+      "sha256": "706919993ec1a507ebbe76effc04efeda935bf255353ff82d9da143a232c140c",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-41.json.bin"
     },
     {
       "name": "products-42.json.bin",
-      "bytes": 239459,
-      "sha256": "55085b976e013bdfeca93a210e88dcda0667d57b01f4219c54b2c6937554531e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-42.json.bin"
+      "bytes": 240910,
+      "sha256": "4f3b0ca32c355d58f69dedcc19e72ed97530b0f4ae980eb0f77afcc2284a2068",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-42.json.bin"
     },
     {
       "name": "products-43.json.bin",
-      "bytes": 232651,
-      "sha256": "17e4a91f74edb30618d55d87b97d9b9062a1fec84a891fb9a01b2c3e9ebd4ae9",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-43.json.bin"
+      "bytes": 233387,
+      "sha256": "7fbb4a6599c13899fcbe22dba469cc2ffc9e4e43d21d952bc09873cfb8b1e5eb",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-43.json.bin"
     },
     {
       "name": "products-44.json.bin",
-      "bytes": 241092,
-      "sha256": "91c0ee411b2ad5670b495898bf980af536c8f018bbca625550dad05feec1aac1",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-44.json.bin"
+      "bytes": 241270,
+      "sha256": "e6bd64343788bab34ae06cacd52607afa1aefd7c767c965838ac18b062eb594f",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-44.json.bin"
     },
     {
       "name": "products-45.json.bin",
-      "bytes": 240431,
-      "sha256": "2998b02ea4f18b8cf77af09362cf8b2a10057acef17c2dea3a5f39b670a192a9",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-45.json.bin"
+      "bytes": 241162,
+      "sha256": "23abb94b3a3f31107561a59c118ac37d42dbced6c04bd880bc477dce84274a08",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-45.json.bin"
     },
     {
       "name": "products-46.json.bin",
-      "bytes": 250475,
-      "sha256": "27c35ed8ac059565cc608891af5a78f3d7fc1e7384654963e646b25deb4cf6e3",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-46.json.bin"
+      "bytes": 250983,
+      "sha256": "33cfcf62b0736e79a6a6065e8caabee95a99a522d051799bec033df5a982debb",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-46.json.bin"
     },
     {
       "name": "products-47.json.bin",
-      "bytes": 228239,
-      "sha256": "b66b70f6672a72ac67effeafbfff9a9b4eca28413604b89db5efc2cf92c94281",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-47.json.bin"
+      "bytes": 228488,
+      "sha256": "b6ef7e5174ee6b0cb35fbc2fcb98e62680055db8a3ab2bc98459c6c2b68f8966",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-47.json.bin"
     },
     {
       "name": "products-48.json.bin",
-      "bytes": 230938,
-      "sha256": "2461823515453e4f1893651754c3140e0ab56f5397722bb7e559659d8021e80a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-48.json.bin"
+      "bytes": 231057,
+      "sha256": "b706473584a0685dc20574a5e36c6dd754f17f936e4d3c6df28cb2bff835ffd3",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-48.json.bin"
     },
     {
       "name": "products-49.json.bin",
-      "bytes": 237605,
-      "sha256": "453c1bd7dfad9e89f2b9acad41ae9b527a9f0dd413ebde8c93a927451e56f382",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-49.json.bin"
+      "bytes": 238959,
+      "sha256": "fe182428215edf70696bda3d5fa342c98ce3ee920a23c06edceefde439842b81",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-49.json.bin"
     },
     {
       "name": "products-50.json.bin",
-      "bytes": 234444,
-      "sha256": "fd2bb4d77f108a47ab624b490e4c0c249511b968af8045c5eabbfdcff8ac7a1e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-50.json.bin"
+      "bytes": 234646,
+      "sha256": "599db0ba5cd671bf08d24e067f114d9b6e3a561505708f488fc2601e46cd86ef",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-50.json.bin"
     },
     {
       "name": "products-51.json.bin",
-      "bytes": 243953,
-      "sha256": "3faaef822f434b86aeddb3996ebb81621bbbc72c5866c6e28926868b6466b2f2",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-51.json.bin"
+      "bytes": 244340,
+      "sha256": "3415eb1093742b98bc13330fee29bd05f6b403d6e5288f9cf22a5f871f2f56d5",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-51.json.bin"
     },
     {
       "name": "products-52.json.bin",
-      "bytes": 234171,
-      "sha256": "ee2e9b5b8cc704c9e864f11217b346125fcac0e5b209ef8fdbc8a962fd22cd30",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-52.json.bin"
+      "bytes": 234542,
+      "sha256": "db6976a314b820cad368756dbdc25c7de0416940efe9b15c3ae852d87c7a6920",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-52.json.bin"
     },
     {
       "name": "products-53.json.bin",
-      "bytes": 248425,
-      "sha256": "59c19a1fc528773c6b8e075e7892fc2954926735c4f212daf41a4fa85403042e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-53.json.bin"
+      "bytes": 248725,
+      "sha256": "827ec352c9ac7506daada4bc77d58a4cf008468ff1c0135b3a5d6e8214cb9468",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-53.json.bin"
     },
     {
       "name": "products-54.json.bin",
-      "bytes": 234656,
-      "sha256": "2d09c84939db6980ed606a5361178ac22d38dae49fda80377d66c274ae100f8b",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-54.json.bin"
+      "bytes": 234808,
+      "sha256": "7f517563f8c62b40f11abb7e17bd434978ca2c1a1f114b03745d98e4de03ca6c",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-54.json.bin"
     },
     {
       "name": "products-55.json.bin",
-      "bytes": 233248,
-      "sha256": "192a636bba8c0e79004512712f81727a1f8bbbf0cc821fb0f8a904fc44bc9e23",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-55.json.bin"
+      "bytes": 233496,
+      "sha256": "0112b19848db9a0f10adcaedc469929fd1adc8ef34b66943755b37d3be2fe527",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-55.json.bin"
     },
     {
       "name": "products-56.json.bin",
-      "bytes": 245798,
-      "sha256": "350c39f6b855f3e8fb8592a474346f314dbfb5efd8d9af08d28063b6cb6c1c50",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-56.json.bin"
+      "bytes": 246154,
+      "sha256": "1184de2e0e7cfe82ba8c5de52cb7aa322cb03a739df8465eb48302bc5eb22a97",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-56.json.bin"
     },
     {
       "name": "products-57.json.bin",
-      "bytes": 235194,
-      "sha256": "6051c1e32b818972adc0b011df4259603b1e596dd209f99037144e7f9fc9d0f4",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-57.json.bin"
+      "bytes": 235264,
+      "sha256": "9b8d74e8398877fc9790c4903d8cf3d4ca1725aeb78f4cf798f9855e302326dc",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-57.json.bin"
     },
     {
       "name": "products-58.json.bin",
-      "bytes": 242945,
-      "sha256": "a874464b5c074989fea7261bbbc64055d9a539f10f78186d1063c592e5c872c5",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-58.json.bin"
+      "bytes": 243149,
+      "sha256": "d4879c5e019dccf57b3ac585c5c614d4e25ee9a88bac525d43d63b01b838b1f7",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-58.json.bin"
     },
     {
       "name": "products-59.json.bin",
-      "bytes": 251359,
-      "sha256": "60eb6ec127dda77ad593642925ed9132dcc42dda5634f3f563ed16d80a06c1ef",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-59.json.bin"
+      "bytes": 251627,
+      "sha256": "dc009f76a9013bf675e9bc2bf33392d12f282409dc6450ec77272725571b054a",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-59.json.bin"
     },
     {
       "name": "products-60.json.bin",
-      "bytes": 242437,
-      "sha256": "28fd8c350143577a02e98365cbb7eeb50fbd6281a0d916ada44b8e8670222b8d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-60.json.bin"
+      "bytes": 242820,
+      "sha256": "5e14a53163ff0426faeff61a23f1f25f0e2abc9d5a6290ecc05ba4bf2b6ff806",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-60.json.bin"
     },
     {
       "name": "products-61.json.bin",
-      "bytes": 234905,
-      "sha256": "b1d78774e4ecefde102033289a3b565372379229a8e7ee9b604ca8927085c0c0",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-61.json.bin"
+      "bytes": 235413,
+      "sha256": "14627d9c6164ecee338ae592dba0040b8b9cfbe1bb87d73481adfa9115e9d1d2",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-61.json.bin"
     },
     {
       "name": "products-62.json.bin",
-      "bytes": 231634,
-      "sha256": "a4ee45034525ec3d2b9c4130a9242834a97f9376da457a8e0668dfecdc815ff4",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-62.json.bin"
+      "bytes": 231963,
+      "sha256": "c00f785eeb4d1d7bd39122ab59ed39af9c0b5a69cb5f05747e956f557da94a2e",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-62.json.bin"
     },
     {
       "name": "products-63.json.bin",
-      "bytes": 227288,
-      "sha256": "4d5e268a25ae21d511fa3a726dbc65abdc21098637fd9c1e10bb47e9708f37c4",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-63.json.bin"
+      "bytes": 227739,
+      "sha256": "5994a08cb8748d2fafc38a49d679b20d5cf200574a7bf3fec782ed671a508884",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-63.json.bin"
     },
     {
       "name": "products-64.json.bin",
-      "bytes": 223165,
-      "sha256": "8b086f6a968ffc0aee9daf906d530f7bae8431edf6caa0d2f7523a5f86cb38d7",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-64.json.bin"
+      "bytes": 223810,
+      "sha256": "cfcee9021461e6458cbc11933296a5fa9c9dc5b7afb36a4e1662ff9a43aabd66",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-64.json.bin"
     },
     {
       "name": "products-65.json.bin",
-      "bytes": 233588,
-      "sha256": "2728faaa39fb4a57432e151ae0e0d9a66eea713b3156e350891facd6e312ac23",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-65.json.bin"
+      "bytes": 233851,
+      "sha256": "6eff309f925072ca83b8fecb60238cce0bf55f5946b5f663ffadc99ca0ed3a34",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-65.json.bin"
     },
     {
       "name": "products-66.json.bin",
-      "bytes": 245940,
-      "sha256": "4d27c0cb8e450de04c9d53602643b2c0377a92bed255bd76f076bcf2085c850d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-66.json.bin"
+      "bytes": 246387,
+      "sha256": "170365f9915e988998d293820d2f2f4b7d502e5b6e3e29180e3faf4deddaf112",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-66.json.bin"
     },
     {
       "name": "products-67.json.bin",
-      "bytes": 233499,
-      "sha256": "5329d977da5e0630864edf09700e638eef22fdd36909a158f76198d79e580d1b",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-67.json.bin"
+      "bytes": 233662,
+      "sha256": "b8a6a6c9abba82b6927c87dedea4197f2f8bbb9ed59f59d14846dd62a521dc2b",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-67.json.bin"
     },
     {
       "name": "products-68.json.bin",
-      "bytes": 236809,
-      "sha256": "82a52b7f52d294d465d888c4eabee4618cc853d8a6c01ba135e901db038d6990",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-68.json.bin"
+      "bytes": 237071,
+      "sha256": "24362f58e7db83c8ceb479e749b10ed210fd1b474bdc6b14d14c96d71f0110e3",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-68.json.bin"
     },
     {
       "name": "products-69.json.bin",
-      "bytes": 232997,
-      "sha256": "71231e4d4f87301552e65a299acbb2977aa1a14900ee9ad8aee8a683a43218fc",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-69.json.bin"
+      "bytes": 233753,
+      "sha256": "f0d5490dc4bf30e9e8a790e4e4821d5b6699b4dc39f9c8d73dab8786c9f60831",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-69.json.bin"
     },
     {
       "name": "products-70.json.bin",
-      "bytes": 229034,
-      "sha256": "73ec5e462a93c568f2e5b6ec47c1c1724793c0970e3be88a0ffe1f8a33f66bad",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-70.json.bin"
+      "bytes": 229334,
+      "sha256": "922601409c068746a6613b043edd956da815dc71ac63f39b8781cd4a0258f8aa",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-70.json.bin"
     },
     {
       "name": "products-71.json.bin",
-      "bytes": 228430,
-      "sha256": "9e799366bf8576e1c45b2bae523237c433dcfd5658f1fe72b7feee18a641c548",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-71.json.bin"
+      "bytes": 228594,
+      "sha256": "109ae27f9f418fe40174510108045cdc3aa36c5c6d6bc6da2d5fb3129c072388",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-71.json.bin"
     },
     {
       "name": "products-72.json.bin",
-      "bytes": 232907,
-      "sha256": "78829af4e140ddf3e831e703a24c0b6e22644ddfa543edc7cb1690f2f2906175",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-72.json.bin"
+      "bytes": 233091,
+      "sha256": "67a1e2fcedd3774d870edea7124c6d9461b172d9b1f14249a0bec82d434dbc09",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-72.json.bin"
     },
     {
       "name": "products-73.json.bin",
-      "bytes": 232604,
-      "sha256": "cb27451f014e59116643163e5051761af80766819e8a11f1b19ee954f7e9035a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-73.json.bin"
+      "bytes": 233453,
+      "sha256": "b207fb7426ad41a098c0ac9e7327647c34f5a7c7c17338974e23f13128ba7086",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-73.json.bin"
     },
     {
       "name": "products-74.json.bin",
-      "bytes": 224697,
-      "sha256": "e451247401783eda5dee232bde6fef787b4a3b3a46c35c3c8ba1f9583552f91c",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-74.json.bin"
+      "bytes": 225066,
+      "sha256": "6413a1a07a90dd25a9e287aecdc21c3abafbb1761be34ed843ef7d3621d5caee",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-74.json.bin"
     },
     {
       "name": "products-75.json.bin",
-      "bytes": 227023,
-      "sha256": "7136230ff584663830db8cf4d010a5481cccde59f4492a2ed5ea677b75519802",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-75.json.bin"
+      "bytes": 227091,
+      "sha256": "9313958dfcc606a8bd704249ba541b058049381e71e2a50f529275c3fe343eff",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-75.json.bin"
     },
     {
       "name": "products-76.json.bin",
-      "bytes": 225401,
-      "sha256": "092755f849079df4c3754b4c2b0d7b12cd806a12ae02b2d897868d901d142acd",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-76.json.bin"
+      "bytes": 225784,
+      "sha256": "23654ce2a902377ebd5d568dfadb5e6bcd951ae1a69033b23ea18557bf78d8f6",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-76.json.bin"
     },
     {
       "name": "products-77.json.bin",
-      "bytes": 232582,
-      "sha256": "5165e2a6a4f44ac00ab2b60e6af0ba2a4014eb0033040fd3045bb5fc9c186fa9",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-77.json.bin"
+      "bytes": 232752,
+      "sha256": "9f0c7d29988315442290e29dab0355ab2ef947190749de1be91cc1b2018ab841",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-77.json.bin"
     },
     {
       "name": "products-78.json.bin",
-      "bytes": 232280,
-      "sha256": "927d4f57397c825fdf4c989525d5dada661d54217783cd7723f3b93b10ecb6d8",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-78.json.bin"
+      "bytes": 232328,
+      "sha256": "137568bfe71725d611b773c74be117f18f4e533e24b1c67be5c2e83ba6286650",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-78.json.bin"
     },
     {
       "name": "products-79.json.bin",
-      "bytes": 223700,
-      "sha256": "aed4a98bd0bf426c65c60340572dde07c05a98ec0562106def7eb1ae8986c3ad",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-79.json.bin"
+      "bytes": 224430,
+      "sha256": "a7ac17e28f31eb5b35cf7f0575174080aaac86bdef3a052400bf88bb8b4c82c4",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-79.json.bin"
     },
     {
       "name": "products-80.json.bin",
-      "bytes": 230741,
-      "sha256": "239a620f2c05b97b2402b4c946542ce68b1b3301e251d32be1b727edcf550089",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-80.json.bin"
+      "bytes": 232437,
+      "sha256": "ac46663089d2bb0c5e0be83bb10ea28791ae448ea06e3835f17323b357bdef76",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-80.json.bin"
     },
     {
       "name": "products-81.json.bin",
-      "bytes": 230170,
-      "sha256": "3559c94c923e1d6b9bc718a6d35c68120738b42be991c284807087a2a0e2ef0d",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-81.json.bin"
+      "bytes": 230510,
+      "sha256": "44ece337654cc413945680cb80f47da7276dd3cc1f4c0482633519d3c62f33fe",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-81.json.bin"
     },
     {
       "name": "products-82.json.bin",
-      "bytes": 229801,
-      "sha256": "cdc465fa7c354761d7dd9136e8f05834bdeb49187b845e3bc4362894eb5d15e1",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-82.json.bin"
+      "bytes": 230195,
+      "sha256": "b5b857c4abcc8b0d0df8d2aed389acbab1e6bc465b6e07eea5ee57355484e785",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-82.json.bin"
     },
     {
       "name": "products-83.json.bin",
-      "bytes": 242380,
-      "sha256": "f1d548f3e4d667444764e98ab5803e6a2dd198dff63e25f58a47b2baf05bc54c",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-83.json.bin"
+      "bytes": 242458,
+      "sha256": "e67bd25d9ec99c13b1e37fab6f3a19eddc0eaf42af44f6d17e6c10a5c23229f4",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-83.json.bin"
     },
     {
       "name": "products-84.json.bin",
-      "bytes": 232745,
-      "sha256": "70216e8d2a76150b3b4fc7806a9e5ff8099376bfd390f12d6314ca5c2ccef116",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-84.json.bin"
+      "bytes": 233001,
+      "sha256": "971dddfbe16f914fe7838e53a00ef525e248a4e77ebc39d0b0bca7bc8ed5dcb9",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-84.json.bin"
     },
     {
       "name": "products-85.json.bin",
-      "bytes": 213231,
-      "sha256": "19c88be311e67553e6d792276ca47fcb6b8d91e9dadf4fa3949f060560d0dbc8",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-85.json.bin"
+      "bytes": 213671,
+      "sha256": "5f2b41b0240ec13696010efbb2d2ddf8f5657e32d9cc876e14b6ba3fe306c86a",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-85.json.bin"
     },
     {
       "name": "products-86.json.bin",
-      "bytes": 236940,
-      "sha256": "49e47e8d7faf116f7e864ba023b7be609273fdfdf17c4c4e4502f79add865296",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-86.json.bin"
+      "bytes": 237709,
+      "sha256": "fba447b7af9f6ac7e6be2f56cff7337e7514c2694f2de815716fdd95cce1ddd8",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-86.json.bin"
     },
     {
       "name": "products-87.json.bin",
-      "bytes": 228898,
-      "sha256": "3d838286e42c1882b9d4486fa9e1cd4855bbbecb68927166ba018657faa9ed0e",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-87.json.bin"
+      "bytes": 229338,
+      "sha256": "d8aa907a36098dffe65e330568cf72c9d9623b2c28ddf0973d2840ee89177ee9",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-87.json.bin"
     },
     {
       "name": "products-88.json.bin",
-      "bytes": 215897,
-      "sha256": "8250c66291c39ac5b24fde6ff3cc83cca8cc4a4bc4cf78ccbb82c01b99703bf8",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-88.json.bin"
+      "bytes": 216481,
+      "sha256": "28ee20a5b7a3074075dd93bfa4891f3de955a732dcc25ea28bcd34abb890dd02",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-88.json.bin"
     },
     {
       "name": "products-89.json.bin",
-      "bytes": 223799,
-      "sha256": "6e6a2afd2364244c860ddaef42e77fb4d5f2718fe9204d377aec77bfd82d8322",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-89.json.bin"
+      "bytes": 224041,
+      "sha256": "d81b7a7f42e4d5558b48ac942d68898e3e5b1a47d0e3174ccc4ba3d2a06ef804",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-89.json.bin"
     },
     {
       "name": "products-90.json.bin",
-      "bytes": 236372,
-      "sha256": "3af76d034674983b263991e59e2a03e0832a9367251527505d0b249d9379f7df",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-90.json.bin"
+      "bytes": 237153,
+      "sha256": "878137191e35995f1177231b70ab81c4ba8a293e858fe867f70935eec659ebdf",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-90.json.bin"
     },
     {
       "name": "products-91.json.bin",
-      "bytes": 239644,
-      "sha256": "388ad538907e2c6b7b836c61799b6ed2b22f129f33b8f25076cbee362d55614a",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-91.json.bin"
+      "bytes": 240081,
+      "sha256": "c1c4e8813bb32aa0d4df22da788667d895a6c496761819225e0a4e8faa5f3b9d",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-91.json.bin"
     },
     {
       "name": "products-92.json.bin",
-      "bytes": 229271,
-      "sha256": "af1c5d4640a275f35b2d12474c13e5b19d526e33cac9e085420216be404abdf5",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-92.json.bin"
+      "bytes": 229695,
+      "sha256": "4cb58b09061aa33b053703628f096a39341bdebf0474e56cae78eecc1088258a",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-92.json.bin"
     },
     {
       "name": "products-93.json.bin",
-      "bytes": 234299,
-      "sha256": "831e69fa25947f18a1bcf8fbfe0f5e284e4c9c37d377780679120c97f8141c3b",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-93.json.bin"
+      "bytes": 234918,
+      "sha256": "1a9acf044153aaa7beace8b166b55df24db4b125573c8122957a63c2d407ad8e",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-93.json.bin"
     },
     {
       "name": "products-94.json.bin",
-      "bytes": 230442,
-      "sha256": "e040feb4a9d5526363ccc1e3b18b07f3692828e1f8a9da6c73298b5ef332f275",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-94.json.bin"
+      "bytes": 230580,
+      "sha256": "cf86974fd3f5f6e5d4e9460de8c74439d21991f99c86c6aae7b90ec083777483",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-94.json.bin"
     },
     {
       "name": "products-95.json.bin",
-      "bytes": 234714,
-      "sha256": "c28f0c0a7fc3929ba197634b08f6c7dd4da6aca6950b0144ee369d664461f7a3",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-95.json.bin"
+      "bytes": 235017,
+      "sha256": "ad4f02d231c9ae99da6ab6429daa5e009a10e45ad0dea8913e7dc49c93cbb4ce",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-95.json.bin"
     },
     {
       "name": "products-96.json.bin",
-      "bytes": 216882,
-      "sha256": "387ad289b97bae3b86d2fa06d466ede83ca5e2b7271d3af7cf65c1e6b7bd0dbb",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-96.json.bin"
+      "bytes": 217057,
+      "sha256": "632ec2e9ce03dd59abdc5af84cf548c067b05a4069feb34cbdc4a75868ed9cff",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-96.json.bin"
     },
     {
       "name": "products-97.json.bin",
-      "bytes": 228507,
-      "sha256": "1399d5bee00f821d3e895200f95f5667ec75285fff69bd39ea66c0a634165eb6",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-97.json.bin"
+      "bytes": 228765,
+      "sha256": "568caac2f8de048595ca4cb94c1ae42cba095a91864b30aa8d4c8f447641579c",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-97.json.bin"
     },
     {
       "name": "products-98.json.bin",
-      "bytes": 219910,
-      "sha256": "4baa72ac0f4911fc2d04c416b079b3bb189a6ba3279b1e66de6874e60e95f554",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-98.json.bin"
+      "bytes": 220338,
+      "sha256": "739a51531624f39b78e1ced09dd2021e63338b382b4b1c3e6123f5404d63682e",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-98.json.bin"
     },
     {
       "name": "products-99.json.bin",
-      "bytes": 224348,
-      "sha256": "d75156550a2c9ba8f65e0f692453e69ccc8c0f42a95095164be509be318e9028",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/products-99.json.bin"
+      "bytes": 224459,
+      "sha256": "332cd1595a7dee480f9bfbffc5b9c044b888bb34f7f1fd5d99c193244ffaa8c9",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/products-99.json.bin"
     },
     {
       "name": "index.json.bin",
-      "bytes": 4029116,
-      "sha256": "bde87b6bc53b7eb520d6c204ab37aa2d2fcd03999f0e7b2dc31fa883baa04726",
-      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-728df20bae34fdab/index.json.bin"
+      "bytes": 4036915,
+      "sha256": "bdf3b5273e841cc072f34fa50fdf11f2572a54a4ec6db154d6539ad4eb842824",
+      "url": "https://github.com/Aidreaming/DAVE-APK/releases/download/food-cfa449db80e7ac69/index.json.bin"
     }
   ]
 }
